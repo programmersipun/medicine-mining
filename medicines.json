@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Aspirin",
+    "composition": "Acetylsalicylic acid",
+    "risk_description": "Low risk",
+    "risk_factors": ["Increased bleeding risk", "Gastric irritation"],
+    "tips": ["Take with food to reduce stomach upset", "Avoid if allergic to NSAIDs"]
+  },
+  {
+    "name": "Ibuprofen",
+    "composition": "Ibuprofen",
+    "risk_description": "Moderate risk",
+    "risk_factors": ["Heart attack or stroke", "Stomach ulcers"],
+    "tips": ["Use lowest effective dose", "Avoid long-term use without medical advice"]
+  },
+  {
+    "name": "Paracetamol",
+    "composition": "Paracetamol",
+    "risk_description": "Low risk",
+    "risk_factors": ["Liver damage if overdosed"],
+    "tips": ["Do not exceed 4g per day", "Consult doctor for prolonged use"]
+  },
+  {
+    "name": "Amoxicillin",
+    "composition": "Amoxicillin",
+    "risk_description": "Low risk",
+    "risk_factors": ["Allergic reactions", "Antibiotic resistance"],
+    "tips": ["Complete full course", "Report any rash or swelling"]
+  },
+  {
+    "name": "Metformin",
+    "composition": "Metformin",
+    "risk_description": "Low risk",
+    "risk_factors": ["Lactic acidosis (rare)", "Vitamin B12 deficiency"],
+    "tips": ["Monitor blood sugar regularly", "Take with meals to reduce GI side effects"]
+  }
+]
